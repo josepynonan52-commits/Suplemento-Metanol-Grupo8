@@ -1,0 +1,18 @@
+digraph G {
+  graph [rankdir=TB, nodesep=0.25, ranksep=0.22, fontname="DejaVu Sans", dpi=300, size="3.2,6.2"];
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=10, width=2.9, margin="0.10,0.06", color="#333333"];
+  edge [color="#333333", arrowsize=0.6, fontname="DejaVu Sans", fontsize=9];
+  a [label="Datos de entrada: S11, parámetros,\nunidades y semilla (registro)", fillcolor="#dbe8f6"];
+  b [label="K° de cada fuente (Mbatha, Graaf,\ndatos estándar) y Q de la salida\narchivada: phi_pr(), cocientes()", fillcolor="#dbe8f6"];
+  c [label="Resolver equilibrio (PR e ideal)\no integrar reactor (Radau)\nsolve_case()", fillcolor="#fde5cc"];
+  d [label="¿Cumple balances y equilibrio?\n|ln(Q/K°)| < 1e-8 · F > 0 · C,H,O < 1e-7\nenergía < 1e-6 · fase estable (TPD ≥ 0)", shape=diamond, style="filled", fillcolor="#fff4c2", width=3.1, height=1.25, fontsize=9];
+  r [label="Rechazar: registrar causa\ny no exportar", fillcolor="#f6d1d1", width=1.6];
+  e [label="Contraste diagnóstico con DWSIM:\nextensiones, cierre elemental, Q/K°", fillcolor="#fde5cc"];
+  f [label="Exportar CSV, tablas, figuras\ny versiones (una misma ejecución)", fillcolor="#dcefd9"];
+  a -> b -> c -> d;
+  d -> e [label=" sí"];
+  d -> r [label=" no"];
+  r -> c [style=dashed, label=" revisar"];
+  e -> f;
+  {rank=same; d; r}
+}

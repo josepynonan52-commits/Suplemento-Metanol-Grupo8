@@ -1,0 +1,8 @@
+{
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "pandas": "3.0.5",
+ "chemicals": "1.5.2",
+ "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39"
+}

@@ -1,0 +1,6 @@
+fuente,K1,K2,lnQ_K0_1,lnQ_K0_2
+Datos estandar + Cp(T) [Poling],2.185e-05,0.0112103,0,0
+Mbatha [3],2.19294e-05,0.0117173,0.00362632,0.0442347
+Graaf [4],1.85632e-05,,-0.163021,
+Q aparente salida archivada DWSIM,3.12758e-05,0.0121867,0.358646,0.0835082
+Q corregido (PR) salida archivada DWSIM,2.35616e-05,0.0111751,0.0754185,-0.00314181
